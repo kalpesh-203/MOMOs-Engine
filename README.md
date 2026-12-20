@@ -1,3 +1,5 @@
+[MOMOs Engine — Memory Operators & Memory Optimizer System](assets/Momos-engine.svg)
+
 # MOMOS Engine
 
 **A high-performance systems engine focused on memory efficiency, fast data processing, and scalable infrastructure.**
@@ -13,6 +15,8 @@ MOMOS Engine is an evolving systems-engineering architecture project designed to
 - **Modularity:** Keep core engine components extensible for future capabilities.
 
 ## Current Capabilities
+
+![MOMOs Engine — Memory Operators & Memory Optimizer System](assets/Momos-explain.png)
 
 ### Fast, Memory-Efficient File Transfer
 
