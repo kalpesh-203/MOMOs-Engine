@@ -22,13 +22,6 @@ MOMOS Engine is an evolving systems-engineering architecture project designed to
 
 ## Current Capabilities
 
-<p align="center">
-  <img
-    src="./assets/momos_explain.png"
-    alt="momos Preview"
-    width="100%"
-  />
-</p>
 
 ### Fast, Memory-Efficient File Transfer
 
@@ -56,6 +49,14 @@ The architecture aims to support:
 - Lower overhead during continuous processing.
 
 ## Future Roadmap
+
+<p align="center">
+  <img
+    src="./assets/momos_explain.png"
+    alt="momos Preview"
+    width="100%"
+  />
+</p>
 
 ### 1. High-Speed Algorithmic Trading Engine
 
