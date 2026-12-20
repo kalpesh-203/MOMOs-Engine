@@ -24,7 +24,7 @@ MOMOS Engine is an evolving systems-engineering architecture project designed to
 
 <p align="center">
   <img
-    src="./assets/momos-explain.png"
+    src="./assets/momos_explain.png"
     alt="momos Preview"
     width="100%"
   />
